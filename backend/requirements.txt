@@ -1,0 +1,8 @@
+Flask
+flask-cors
+flask-jwt-extended
+fastapi
+uvicorn
+mysql-connector-python
+opencv-python
+numpy
